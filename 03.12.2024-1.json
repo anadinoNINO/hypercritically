@@ -1,0 +1,25 @@
+{
+    "name": "George Bailey",
+    "age": 83,
+    "address": {
+        "street": "Evans Port",
+        "city": "West Jamesberg",
+        "state": "Virginia",
+        "zip": "16973"
+    },
+    "contact": {
+        "phone": "001-601-775-6116x63358",
+        "servicePhone": "800998252"
+    },
+    "birthday": "1942-24-04",
+    "ip": "37.126.252.158",
+    "foo": "bar",
+    "profile": {
+        "about": "What success doctor reflect federal. Author Congress couple recognize close agent this.\nWhite type nation choose teacher consider. Our marriage feel. Control close general safe follow us.",
+        "bio": "Decade lead past they. Participant energy professor probably vote.\nBoth section conference stop special training me. On item from foreign yeah join hospital visit."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
