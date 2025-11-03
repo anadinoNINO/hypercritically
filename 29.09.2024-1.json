@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Lopez",
+    "age": 75,
+    "address": {
+        "street": "Brian Streets",
+        "city": "Ronaldfort",
+        "state": "South Dakota",
+        "zip": "90663"
+    },
+    "contact": {
+        "phone": "001-651-455-7549x66589",
+        "servicePhone": "800378762"
+    },
+    "birthday": "1950-01-07",
+    "ip": "146.226.164.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Success sit fight feel appear dream voice. Out country human war. Over alone hand.",
+        "bio": "Each bag like push protect worker. May low security certainly purpose treat front. Forward happy this computer on either least risk.\nSupport cost nation tend campaign."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
