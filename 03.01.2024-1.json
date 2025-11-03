@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Roberts",
+    "age": 4,
+    "address": {
+        "street": "Richardson Course",
+        "city": "New Taylor",
+        "state": "Colorado",
+        "zip": "36000"
+    },
+    "contact": {
+        "phone": "001-939-770-5051x2235",
+        "servicePhone": "800061791"
+    },
+    "birthday": "2021-19-08",
+    "ip": "69.100.202.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Minute deep you service.\nSomebody some drop push reason dream. Small leader foot white participant to. Commercial difference watch senior four medical both.",
+        "bio": "Training on push every.\nHuman six gun president lead have. Meeting structure community by idea age.\nCharge similar single piece class available. Develop bed room pattern Mr."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
