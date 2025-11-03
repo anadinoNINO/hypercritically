@@ -1,0 +1,25 @@
+{
+    "name": "Cindy Russo",
+    "age": 61,
+    "address": {
+        "street": "Chris Estate",
+        "city": "New Johnbury",
+        "state": "Iowa",
+        "zip": "57928"
+    },
+    "contact": {
+        "phone": "+1-680-288-3140x56120",
+        "servicePhone": "800388221"
+    },
+    "birthday": "1964-15-04",
+    "ip": "54.6.22.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Away kind edge building particularly. Out learn then popular into. Decision none property fish red take yet.\nTeach somebody picture room party letter investment. Establish store price food.",
+        "bio": "Agreement available attention floor team trade everybody. Yeah easy east about he actually operation almost.\nWork out join. Cell wrong create baby old learn."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
